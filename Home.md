@@ -3,9 +3,9 @@
 register compulsory
 login once
 ## Front Design
-Dashboard View
-My T-Shirts View
-My T-Shirts Gallery View
+* Dashboard View
+* My T-Shirts View
+* My T-Shirts Gallery View
 ### Brainstormin
 * my shirts
 * CRUD (business rules)
