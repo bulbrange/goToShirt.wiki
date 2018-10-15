@@ -8,18 +8,18 @@ My T-Shirts View
 My T-Shirts Gallery View
 ### Brainstormin
 * my shirts
-** CRUD (business rules)
-* my friends / my groups
-** create new group
-** add friend
-** invite to group / bidirectional
-* Invite to app
+* CRUD (business rules)
+    * my friends / my groups
+    * create new group
+    * add friend
+    * invite to group / bidirectional
+    * Invite to app
 * settings
-** profile
-** avatar
-** name
-** email
-** change password
+    * profile
+    * avatar
+    * name
+    * email
+    * change password
 * groups
 ## T-shirt view
 Babylon
@@ -28,10 +28,10 @@ Babylon
 ### Brainstorming
 * Chat
 * How can you create a shirt:
-** upload logo (small, medium, large)
-** t-shirt color
+    * upload logo (small, medium, large)
+    * t-shirt color
 * share a link (web url)
 * control versions (mini)
-** business rules
-*** only one user / one shirt
+    * business rules
+        * only one user / one shirt
 * shop
