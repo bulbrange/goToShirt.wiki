@@ -3,6 +3,7 @@
 register compulsory
 login once
 ## Front Design
+![](https://avatars3.githubusercontent.com/u/6541847?v=4)
 * Dashboard View
 * My T-Shirts View
 * My T-Shirts Gallery View
